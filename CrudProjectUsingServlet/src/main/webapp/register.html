@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: white;
+            width: 450px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 7px;
+            color: #444;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 11px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 5px rgba(102, 126, 234, 0.4);
+        }
+
+        .gender-options {
+            margin-bottom: 18px;
+            color: #444;
+        }
+
+        .gender-options input {
+            margin-right: 5px;
+            margin-left: 10px;
+        }
+
+        .gender-options input:first-child {
+            margin-left: 0;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        button {
+            width: 50%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button[type="submit"] {
+            background-color: #667eea;
+            color: white;
+        }
+
+        button[type="reset"] {
+            background-color: #e0e0e0;
+            color: #333;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #4c5fd5;
+        }
+
+        button[type="reset"]:hover {
+            background-color: #ccc;
+        }
+
+        @media (max-width: 500px) {
+            .container {
+                width: 100%;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Registration Form</h2>
+
+        <form action="register" method="post">
+
+            <label>Student Name:</label>
+            <input type="text" name="name"
+                   placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label>Password:</label>
+            <input type="password" name="password"
+                   placeholder="Enter password" required>
+
+            <label>Mobile Number:</label>
+            <input type="tel" name="mobile"
+                   placeholder="Enter mobile number">
+
+            <label>Gender:</label>
+
+            <div class="gender-options">
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+            </div>
+
+            <label>Course:</label>
+
+            <select name="course">
+                <option value="">Select Course</option>
+                <option value="Java">Java</option>
+                <option value="Python">Python</option>
+                <option value="React">React</option>
+                <option value="Full Stack">Full Stack Development</option>
+            </select>
+
+            <label>Address:</label>
+
+            <textarea name="address" rows="4"
+                      placeholder="Enter your address"></textarea>
+
+            <div class="buttons">
+                <button type="submit">Register</button>
+                <button type="reset">Clear</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
